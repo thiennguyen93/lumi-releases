@@ -3,6 +3,27 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.105.0",
+      "tag": "lumi-v1.105.0",
+      "date": "2026-12-04",
+      "locales": {
+        "en": {
+          "headline": "Choose how long a pause ends a line of speech",
+          "items": [
+            "A new pause length setting in Settings › AI decides how long a silence ends a line while you speak",
+            "Extensions that transcribe speech can now use your chosen pause length"
+          ]
+        },
+        "vi": {
+          "headline": "Chọn khoảng lặng bao lâu thì kết thúc một dòng khi nói",
+          "items": [
+            "Cài đặt độ dài khoảng lặng mới trong Cài đặt › AI quyết định im lặng bao lâu thì ngắt một dòng khi bạn nói",
+            "Các tiện ích mở rộng chép lời giờ có thể dùng độ dài khoảng lặng bạn chọn"
+          ]
+        }
+      }
+    },
+    {
       "version": "1.104.0",
       "tag": "lumi-v1.104.0",
       "date": "2026-11-27",
