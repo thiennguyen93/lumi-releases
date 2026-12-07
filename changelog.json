@@ -3,6 +3,31 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.106.0",
+      "tag": "lumi-v1.106.0",
+      "date": "2026-12-07",
+      "locales": {
+        "en": {
+          "headline": "Extensions can now show where your disk space went",
+          "items": [
+            "Extensions can scan a disk or a folder to show what takes up space, reading names and sizes, never contents",
+            "Extensions can list your Mac's disks, how full they are and their local snapshots, and eject a disk",
+            "Extensions can open, reveal and Quick Look the files a scan found, with their Finder icons",
+            "Scans reach more folders once you give Lumi Full Disk Access"
+          ]
+        },
+        "vi": {
+          "headline": "Tiện ích mở rộng giờ cho bạn thấy dung lượng ổ đĩa đã đi đâu",
+          "items": [
+            "Tiện ích có thể quét ổ đĩa hoặc thư mục để xem cái gì chiếm chỗ, chỉ đọc tên và kích thước, không đọc nội dung",
+            "Tiện ích có thể liệt kê các ổ đĩa của Mac, mức đầy, các bản chụp cục bộ, và tháo ổ đĩa",
+            "Tiện ích có thể mở, hiện trong Finder và xem nhanh các tệp lần quét tìm được, kèm biểu tượng Finder",
+            "Lần quét đến được nhiều thư mục hơn khi bạn cấp cho Lumi quyền Truy cập toàn bộ ổ đĩa"
+          ]
+        }
+      }
+    },
+    {
       "version": "1.105.0",
       "tag": "lumi-v1.105.0",
       "date": "2026-12-04",
