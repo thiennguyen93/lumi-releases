@@ -3,6 +3,25 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.106.1",
+      "tag": "lumi-v1.106.1",
+      "date": "2026-12-10",
+      "locales": {
+        "en": {
+          "headline": "Apps nested inside other apps can now be chosen",
+          "items": [
+            "You can now pick apps nested inside another app, like the iOS Simulator, for Open App or Toggle App shortcuts."
+          ]
+        },
+        "vi": {
+          "headline": "Có thể chọn ứng dụng nằm bên trong ứng dụng khác",
+          "items": [
+            "Giờ bạn có thể chọn ứng dụng nằm trong ứng dụng khác, như iOS Simulator, cho phím tắt mở hay bật tắt ứng dụng."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.106.0",
       "tag": "lumi-v1.106.0",
       "date": "2026-12-07",
