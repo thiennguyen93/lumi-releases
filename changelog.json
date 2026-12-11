@@ -3,6 +3,27 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.106.2",
+      "tag": "lumi-v1.106.2",
+      "date": "2026-12-11",
+      "locales": {
+        "en": {
+          "headline": "Fix for scrambled text in web search and editor fields",
+          "items": [
+            "Typing in web fields like Slack's search no longer scrambles text or jumps the cursor to the start.",
+            "Snippet expansion in web pages now updates text more reliably, while native fields work as before."
+          ]
+        },
+        "vi": {
+          "headline": "Sửa lỗi gõ chữ bị xáo trộn trong ô tìm kiếm và trình soạn thảo web",
+          "items": [
+            "Gõ vào các ô trên web như ô tìm kiếm của Slack không còn làm chữ bị xáo trộn hay nhảy con trỏ về đầu.",
+            "Mở rộng đoạn chữ viết tắt trên trang web nay cập nhật ổn định hơn, còn các ô bản địa vẫn như trước."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.106.1",
       "tag": "lumi-v1.106.1",
       "date": "2026-12-10",
