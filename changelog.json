@@ -3,6 +3,26 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.107.1",
+      "tag": "lumi-v1.107.1",
+      "date": "2026-12-12",
+      "maintenance": true,
+      "locales": {
+        "en": {
+          "headline": "Fixes for extension settings pages",
+          "items": [
+            "An extension's settings page now appears correctly under Settings instead of floating over sheets and alerts."
+          ]
+        },
+        "vi": {
+          "headline": "Sửa lỗi trang cài đặt tiện ích",
+          "items": [
+            "Trang cài đặt của tiện ích giờ hiển thị đúng trong phần Cài đặt thay vì che lên các hộp thoại và thông báo."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.107.0",
       "tag": "lumi-v1.107.0",
       "date": "2026-12-12",
