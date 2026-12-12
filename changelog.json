@@ -3,6 +3,27 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.107.0",
+      "tag": "lumi-v1.107.0",
+      "date": "2026-12-12",
+      "locales": {
+        "en": {
+          "headline": "Faster folder scans and more reliable Vietnamese typing",
+          "items": [
+            "Folder scans from extensions stay available after you quit and restart, and refresh only what changed.",
+            "Typing Vietnamese fast through an input-method extension no longer leaves a word wrong, such as “muôns” instead of “muốn”."
+          ]
+        },
+        "vi": {
+          "headline": "Quét thư mục nhanh hơn và gõ tiếng Việt ổn định hơn",
+          "items": [
+            "Kết quả quét thư mục của tiện ích vẫn còn sau khi thoát và mở lại, chỉ cập nhật phần thay đổi.",
+            "Gõ tiếng Việt nhanh qua tiện ích bộ gõ không còn ra sai chữ, như “muôns” thay vì “muốn”."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.106.2",
       "tag": "lumi-v1.106.2",
       "date": "2026-12-11",
