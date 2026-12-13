@@ -3,6 +3,27 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.108.0",
+      "tag": "lumi-v1.108.0",
+      "date": "2026-12-13",
+      "locales": {
+        "en": {
+          "headline": "Snippets expand reliably in more apps",
+          "items": [
+            "Snippets now paste instead of typing in apps that drop typed text, like the iOS Simulator and remote desktops.",
+            "Snippets you set to paste now expand instantly in ordinary apps, with the extra wait only where it is needed."
+          ]
+        },
+        "vi": {
+          "headline": "Snippet hoạt động ổn định hơn trong nhiều ứng dụng",
+          "items": [
+            "Snippet giờ dán thay vì gõ trong các ứng dụng làm mất văn bản gõ vào, như iOS Simulator hay máy từ xa.",
+            "Snippet được đặt dán giờ bung ra tức thì trong ứng dụng thông thường, chỉ chờ thêm ở nơi thật sự cần."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.107.1",
       "tag": "lumi-v1.107.1",
       "date": "2026-12-12",
