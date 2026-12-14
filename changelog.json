@@ -3,6 +3,26 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.109.0",
+      "tag": "lumi-v1.109.0",
+      "date": "2026-12-14",
+      "maintenance": true,
+      "locales": {
+        "en": {
+          "headline": "Lumi now needs macOS 12.3",
+          "items": [
+            "Lumi now requires macOS 12.3 or later."
+          ]
+        },
+        "vi": {
+          "headline": "Lumi cần macOS 12.3",
+          "items": [
+            "Lumi nay yêu cầu macOS 12.3 trở lên."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.108.0",
       "tag": "lumi-v1.108.0",
       "date": "2026-12-13",
