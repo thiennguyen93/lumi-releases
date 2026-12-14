@@ -3,6 +3,35 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.112.0",
+      "tag": "lumi-v1.112.0",
+      "date": "2026-12-14",
+      "locales": {
+        "en": {
+          "headline": "Smarter action search and a clearer shortcut sheet",
+          "items": [
+            "Searching actions now finds window positions, media keys, system commands, Settings panes and more.",
+            "Type a flow, profile or extension name and pick it straight away, with results matching from word starts.",
+            "The shortcut sheet groups each action's settings under the Action menu, with keys in a clear field.",
+            "Extensions can draw their own page, with name, version, permissions and quick About and Changelog.",
+            "A menu beside each extension holds its permissions, update, identifier and Uninstall.",
+            "Many touches for turned-off extensions, menu widths, spinning icons and dark mode segments."
+          ]
+        },
+        "vi": {
+          "headline": "Tìm hành động thông minh hơn và bảng phím tắt rõ ràng",
+          "items": [
+            "Tìm hành động giờ thấy cả vị trí cửa sổ, phím media, lệnh hệ thống, trang Cài đặt và nhiều hơn.",
+            "Gõ tên flow, hồ sơ hay tiện ích để chọn ngay, kết quả khớp từ đầu mỗi từ.",
+            "Bảng phím tắt gom cài đặt của mỗi hành động dưới menu Hành động, phím nằm trong ô rõ ràng.",
+            "Tiện ích có thể tự vẽ trang riêng, giữ tên, phiên bản, quyền và lối tắt tới Giới thiệu và Thay đổi.",
+            "Menu bên cạnh mỗi tiện ích chứa quyền, cập nhật, mã nhận dạng và Gỡ cài đặt.",
+            "Nhiều chỉnh sửa cho tiện ích đã tắt, độ rộng menu, biểu tượng quay và phân đoạn ở chế độ tối."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.111.0",
       "tag": "lumi-v1.111.0",
       "date": "2026-12-14",
