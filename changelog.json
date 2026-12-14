@@ -3,6 +3,29 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.110.0",
+      "tag": "lumi-v1.110.0",
+      "date": "2026-12-14",
+      "locales": {
+        "en": {
+          "headline": "A redesigned Lumi",
+          "items": [
+            "Lumi has a fresh new design across every window.",
+            "You can switch a window back to the previous look if you prefer it.",
+            "Extension pages shown in a sheet now match the surrounding colour in dark mode."
+          ]
+        },
+        "vi": {
+          "headline": "Lumi với giao diện mới",
+          "items": [
+            "Lumi có giao diện mới, gọn gàng hơn trên mọi cửa sổ.",
+            "Bạn có thể chuyển cửa sổ về giao diện cũ nếu thích hơn.",
+            "Trang của tiện ích mở rộng khi hiện trong bảng giờ khớp màu nền ở chế độ tối."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.109.0",
       "tag": "lumi-v1.109.0",
       "date": "2026-12-14",
