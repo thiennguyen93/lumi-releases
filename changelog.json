@@ -3,6 +3,30 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.111.0",
+      "tag": "lumi-v1.111.0",
+      "date": "2026-12-14",
+      "maintenance": true,
+      "locales": {
+        "en": {
+          "headline": "Clearer extension updates and a steady update notice",
+          "items": [
+            "The updates list shows what changed and the version it moves from and to, with Update at the end of each row.",
+            "Update All heads the list, and a switched-off extension is now tagged Off instead of greyed out.",
+            "The new-version notice now stays visible on every settings pane, including About."
+          ]
+        },
+        "vi": {
+          "headline": "Danh sách cập nhật rõ ràng hơn và thông báo phiên bản ổn định",
+          "items": [
+            "Danh sách cập nhật cho biết đã thay đổi gì và phiên bản chuyển từ đâu đến đâu, nút Cập nhật ở cuối mỗi dòng.",
+            "Cập nhật tất cả nằm đầu danh sách, và tiện ích đang tắt được gắn nhãn Tắt thay vì làm mờ.",
+            "Thông báo có phiên bản mới nay luôn hiển thị ở mọi trang cài đặt, kể cả trang Giới thiệu."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.110.0",
       "tag": "lumi-v1.110.0",
       "date": "2026-12-14",
