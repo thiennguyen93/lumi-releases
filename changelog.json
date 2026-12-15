@@ -3,6 +3,28 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.112.1",
+      "tag": "lumi-v1.112.1",
+      "date": "2026-12-15",
+      "maintenance": true,
+      "locales": {
+        "en": {
+          "headline": "Fixes for disabled and full-page extensions",
+          "items": [
+            "The banner showing an extension is off is now solid, so the page beneath it no longer shows through.",
+            "You can drag the window by the empty area of the toolbar next to an extension that fills the whole page."
+          ]
+        },
+        "vi": {
+          "headline": "Sửa lỗi hiển thị phần mở rộng",
+          "items": [
+            "Thanh báo phần mở rộng đang tắt giờ hiển thị kín, nội dung bên dưới không còn lộ ra.",
+            "Bạn có thể kéo cửa sổ ở vùng trống cạnh tên phần mở rộng khi nó chiếm toàn bộ trang."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.112.0",
       "tag": "lumi-v1.112.0",
       "date": "2026-12-14",
