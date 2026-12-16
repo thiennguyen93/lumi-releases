@@ -3,6 +3,33 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.114.0",
+      "tag": "lumi-v1.114.0",
+      "date": "2026-12-16",
+      "locales": {
+        "en": {
+          "headline": "Smoother read-aloud and clearer waiting while Lumi gets ready",
+          "items": [
+            "Read-aloud now sounds the same each time you play the same text, unless you ask for variation.",
+            "Playing the same text again starts instantly, since Lumi keeps the recent reading ready.",
+            "While Lumi gets ready, it now tells you what it is waiting on, like loading a model or connecting.",
+            "Assistant answers now show what they are waiting on before the first words appear.",
+            "Extensions can now rewrite selected text while keeping its links, bold, italic and other formatting."
+          ]
+        },
+        "vi": {
+          "headline": "Đọc to mượt hơn và báo rõ khi Lumi đang chuẩn bị",
+          "items": [
+            "Khi đọc to, cùng một đoạn văn bản giờ nghe giống nhau mỗi lần, trừ khi bạn yêu cầu đọc khác đi.",
+            "Đọc lại cùng đoạn văn bản giờ bắt đầu ngay, vì Lumi giữ sẵn bản đọc gần đây.",
+            "Khi đang chuẩn bị, Lumi báo cho bạn biết nó đang chờ gì, như tải mô hình hay kết nối.",
+            "Câu trả lời của trợ lý giờ cho biết đang chờ gì trước khi những chữ đầu tiên hiện ra.",
+            "Tiện ích mở rộng giờ có thể viết lại văn bản bạn chọn mà vẫn giữ liên kết, chữ đậm, nghiêng và định dạng."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.113.0",
       "tag": "lumi-v1.113.0",
       "date": "2026-12-16",
