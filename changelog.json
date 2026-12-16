@@ -3,6 +3,27 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.113.0",
+      "tag": "lumi-v1.113.0",
+      "date": "2026-12-16",
+      "locales": {
+        "en": {
+          "headline": "Lumi can read text aloud",
+          "items": [
+            "Each model in Lumi Models now has its own page, where you can set a reading model's voice and speed.",
+            "Extensions can have Lumi read text aloud on your Mac, in 31 languages and ten voices."
+          ]
+        },
+        "vi": {
+          "headline": "Lumi có thể đọc văn bản thành tiếng",
+          "items": [
+            "Mỗi mô hình trong Lumi Models giờ có trang riêng, nơi bạn chọn giọng và tốc độ đọc cho mô hình.",
+            "Các tiện ích mở rộng có thể nhờ Lumi đọc văn bản thành tiếng trên máy Mac, với 31 ngôn ngữ và mười giọng."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.112.1",
       "tag": "lumi-v1.112.1",
       "date": "2026-12-15",
