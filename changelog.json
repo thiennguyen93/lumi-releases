@@ -3,6 +3,31 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.115.0",
+      "tag": "lumi-v1.115.0",
+      "date": "2026-12-17",
+      "locales": {
+        "en": {
+          "headline": "Pro checkout and licensing move to Polar",
+          "items": [
+            "See plans now opens checkout where you pick a monthly or yearly plan.",
+            "Pro is bought and managed through Polar, with monthly and yearly options.",
+            "The License pane opens Polar's portal and shows your device limit.",
+            "Older Pro licenses from before this change show as inactive and need reactivating."
+          ]
+        },
+        "vi": {
+          "headline": "Mua và quản lý Pro chuyển sang Polar",
+          "items": [
+            "Xem gói giờ mở trang thanh toán để bạn chọn gói theo tháng hoặc theo năm.",
+            "Pro được mua và quản lý qua Polar, với lựa chọn theo tháng hoặc theo năm.",
+            "Khung License mở cổng Polar và hiển thị giới hạn số thiết bị của bạn.",
+            "Giấy phép Pro cũ trước thay đổi này sẽ hiện là không còn hiệu lực, cần kích hoạt lại."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.114.0",
       "tag": "lumi-v1.114.0",
       "date": "2026-12-16",
