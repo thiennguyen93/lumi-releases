@@ -3,6 +3,26 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.115.1",
+      "tag": "lumi-v1.115.1",
+      "date": "2026-12-18",
+      "maintenance": true,
+      "locales": {
+        "en": {
+          "headline": "Tour returns you to the design you were using",
+          "items": [
+            "After finishing the tour, the settings window stays in the design you were using."
+          ]
+        },
+        "vi": {
+          "headline": "Kết thúc hướng dẫn đưa bạn về giao diện đang dùng",
+          "items": [
+            "Sau khi xem xong phần hướng dẫn, cửa sổ cài đặt giữ nguyên giao diện bạn đang dùng."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.115.0",
       "tag": "lumi-v1.115.0",
       "date": "2026-12-17",
