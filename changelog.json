@@ -3,6 +3,30 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.117.0",
+      "tag": "lumi-v1.117.0",
+      "date": "2026-12-18",
+      "maintenance": true,
+      "locales": {
+        "en": {
+          "headline": "Discover shelves scroll like the App Store",
+          "items": [
+            "Discover's shelves scroll sideways with arrows that appear at the edges when you hover.",
+            "The Utilities shelf shows its extensions again, up to six at a time.",
+            "See All now reads See All and shows the count when a shelf has more than fits."
+          ]
+        },
+        "vi": {
+          "headline": "Kệ trong Discover cuộn giống App Store",
+          "items": [
+            "Kệ trong Discover cuộn ngang bằng mũi tên hiện ở hai mép khi bạn rê chuột qua.",
+            "Kệ Utilities hiển thị lại các tiện ích, tối đa sáu mục cùng lúc.",
+            "Nút See All giờ hiện chữ See All kèm số lượng khi kệ còn mục chưa hiển thị."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.116.0",
       "tag": "lumi-v1.116.0",
       "date": "2026-12-18",
