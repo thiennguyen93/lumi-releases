@@ -3,6 +3,31 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.116.0",
+      "tag": "lumi-v1.116.0",
+      "date": "2026-12-18",
+      "locales": {
+        "en": {
+          "headline": "Fn in extension shortcuts and a refreshed welcome tour",
+          "items": [
+            "Extension shortcuts can now use the fn key, such as fn Z.",
+            "Extension pages can record modifier taps like Control Shift pressed and let go.",
+            "The welcome tour, including Replay Tour, now uses the new design throughout.",
+            "Discover shelves show the edge of the next column so you can tell they scroll."
+          ]
+        },
+        "vi": {
+          "headline": "Phím fn trong lối tắt tiện ích và hướng dẫn mới",
+          "items": [
+            "Lối tắt của tiện ích giờ có thể dùng phím fn, chẳng hạn fn Z.",
+            "Trang tiện ích ghi được thao tác nhấn rồi thả phím bổ trợ như Control Shift.",
+            "Hướng dẫn chào mừng, kể cả khi xem lại, giờ dùng thiết kế mới xuyên suốt.",
+            "Kệ Discover hé lộ mép cột kế tiếp để bạn biết là có thể cuộn thêm."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.115.1",
       "tag": "lumi-v1.115.1",
       "date": "2026-12-18",
