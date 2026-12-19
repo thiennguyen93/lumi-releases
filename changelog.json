@@ -3,6 +3,33 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.118.0",
+      "tag": "lumi-v1.118.0",
+      "date": "2026-12-19",
+      "locales": {
+        "en": {
+          "headline": "Read Lumi's full changelog in Settings",
+          "items": [
+            "Settings now has a Changelog under About, with every release in your language.",
+            "The release you run shows as Installed, the next update as Available or Downloaded.",
+            "Older releases load in batches, and search finds any word across the history.",
+            "You can copy a release's notes straight from the Changelog.",
+            "Featured extensions in Discover show a cover and play a short preview."
+          ]
+        },
+        "vi": {
+          "headline": "Xem toàn bộ nhật ký thay đổi trong Cài đặt",
+          "items": [
+            "Cài đặt có mục Nhật ký thay đổi trong phần Giới thiệu, mỗi bản phát hành theo ngôn ngữ của bạn.",
+            "Bản bạn đang dùng hiện Đã cài, bản cập nhật kế tiếp hiện Có sẵn hoặc Đã tải.",
+            "Các bản cũ tải theo đợt, và tìm kiếm hoạt động trên toàn bộ lịch sử.",
+            "Bạn có thể sao chép ghi chú của một bản phát hành ngay từ Nhật ký thay đổi.",
+            "Tiện ích nổi bật trong Discover hiển thị ảnh bìa và phát bản xem trước ngắn."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.117.0",
       "tag": "lumi-v1.117.0",
       "date": "2026-12-18",
