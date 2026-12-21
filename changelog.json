@@ -3,6 +3,33 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.119.0",
+      "tag": "lumi-v1.119.0",
+      "date": "2026-12-21",
+      "locales": {
+        "en": {
+          "headline": "AI agents can set up Lumi, with safer settings saves",
+          "items": [
+            "You can let an AI agent like Claude Code or Cursor set up Lumi, with your approval first.",
+            "Lumi asks before an agent connects, deletes or installs, and every change can be undone.",
+            "The shortcut field shakes and takes focus when the keys you picked can't be saved.",
+            "Changing the Hyper key from the menu bar is no longer undone by your next click in Settings.",
+            "Opening Settings from a link or menu item no longer wrongly says your settings were not saved."
+          ]
+        },
+        "vi": {
+          "headline": "Trợ lý AI thiết lập Lumi, lưu cài đặt an toàn hơn",
+          "items": [
+            "Bạn có thể cho trợ lý AI như Claude Code hay Cursor thiết lập Lumi, sau khi bạn đồng ý.",
+            "Lumi hỏi trước khi trợ lý kết nối, xóa hay cài đặt, và mọi thay đổi đều hoàn tác được.",
+            "Ô phím tắt rung và được chọn khi tổ hợp phím bạn chọn không thể lưu.",
+            "Đổi phím Hyper từ thanh menu không còn bị lần nhấp kế tiếp trong Cài đặt ghi đè.",
+            "Mở Cài đặt từ một liên kết hay mục menu không còn báo nhầm là cài đặt chưa được lưu."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.118.0",
       "tag": "lumi-v1.118.0",
       "date": "2026-12-19",
