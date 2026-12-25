@@ -3,6 +3,31 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.120.0",
+      "tag": "lumi-v1.120.0",
+      "date": "2026-12-25",
+      "locales": {
+        "en": {
+          "headline": "Extensions can reach you from selected text",
+          "items": [
+            "Extensions can add their own item to the menu you get when you right-click selected text.",
+            "A switch on each extension's permissions page turns its menu item off or back on.",
+            "Before you install an extension, its page shows what the menu item will be called.",
+            "If Lumi cannot add the menu item, it tells you so right under the switch."
+          ]
+        },
+        "vi": {
+          "headline": "Tiện ích xuất hiện ngay trên văn bản bạn chọn",
+          "items": [
+            "Tiện ích có thể thêm mục riêng vào menu hiện ra khi bạn nhấn chuột phải lên văn bản đã chọn.",
+            "Mỗi tiện ích có công tắc trong trang quyền để tắt hoặc bật lại mục menu đó.",
+            "Trước khi cài, trang tiện ích cho biết mục menu sẽ có tên là gì.",
+            "Nếu Lumi không thêm được mục menu, phần ngay dưới công tắc sẽ báo cho bạn."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.119.0",
       "tag": "lumi-v1.119.0",
       "date": "2026-12-21",
