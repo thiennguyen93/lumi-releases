@@ -3,6 +3,25 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.121.0",
+      "tag": "lumi-v1.121.0",
+      "date": "2026-12-30",
+      "locales": {
+        "en": {
+          "headline": "Inline suggestions as you type",
+          "items": [
+            "Extensions can now show suggestions right beside the cursor as you type."
+          ]
+        },
+        "vi": {
+          "headline": "Gợi ý ngay khi bạn gõ",
+          "items": [
+            "Tiện ích mở rộng giờ có thể hiện gợi ý ngay bên cạnh con trỏ khi bạn gõ."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.120.0",
       "tag": "lumi-v1.120.0",
       "date": "2026-12-25",
