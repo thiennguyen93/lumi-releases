@@ -3,6 +3,29 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.122.0",
+      "tag": "lumi-v1.122.0",
+      "date": "2027-01-01",
+      "locales": {
+        "en": {
+          "headline": "Extensions can sense where you are typing",
+          "items": [
+            "Extensions can tell which part of an app you are currently typing in.",
+            "Extensions can adjust which parts of an app they watch while running, kept across restarts.",
+            "Parts an extension adds while running are listed on the Permissions sheet."
+          ]
+        },
+        "vi": {
+          "headline": "Tiện ích nhận biết nơi bạn đang gõ",
+          "items": [
+            "Tiện ích có thể cho biết bạn đang gõ ở phần nào trong một ứng dụng.",
+            "Tiện ích có thể đổi những phần nó theo dõi khi đang chạy, và giữ lại sau khi khởi động lại.",
+            "Những phần tiện ích thêm khi đang chạy được liệt kê trong bảng Quyền."
+          ]
+        }
+      }
+    },
+    {
       "version": "1.121.0",
       "tag": "lumi-v1.121.0",
       "date": "2026-12-30",
